@@ -1,0 +1,1 @@
+Illini Scheduler is unofficial and not affiliated with the University of Illinois. Confirm sections, seats and restrictions in Self-Service before you register. This wiki summarizes the [repository docs](https://github.com/illini-scheduler/illini-scheduler/blob/main/docs/README.md), which are the source of truth. Contact: illinischeduler@gmail.com
